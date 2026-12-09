@@ -1,0 +1,31 @@
+# Keil build output
+Objects/
+Listings/
+
+# Keil user settings
+*.uvguix.*
+*.uvoptx
+
+# Build files
+*.o
+*.d
+*.axf
+*.elf
+*.map
+*.lst
+*.crf
+*.dep
+*.htm
+
+# Firmware output
+*.hex
+*.bin
+
+# Backup files
+*.bak
+*.tmp
+*~
+
+# IDE temporary files
+.DS_Store
+Thumbs.db

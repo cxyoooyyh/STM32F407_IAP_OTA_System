@@ -6,3 +6,4 @@
 
 successfull!!！！！！！！！！！！
 
+修复uart fail
